@@ -1,7 +1,7 @@
 <!-- --- title: MyHouse -->
 
 Welcome to the temp-test wiki!
-[[seven|Test-Dash#seven]]
+[[four|Test-Dash#four]]
 
 ## anchor-1
 
